@@ -1,0 +1,8 @@
+{
+  "name": "OVERRIDE-01",
+  "description": "Tactical vape addiction recovery, behavioral dopamine management, and South African Rand debt avalanche elimination console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
